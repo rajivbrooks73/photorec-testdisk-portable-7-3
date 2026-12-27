@@ -62,3 +62,4 @@ Always recover to a separate drive and never to the disk you are scanning. That 
 PhotoRec and TestDisk are open source tools by CGSecurity. Photorec Testdisk Portable 7 3 is an independent portable packaging for Windows. File system behaviour and recovery results depend on the drive's condition and the version used.
 
 <!-- m:f42f784f2e -->
+
